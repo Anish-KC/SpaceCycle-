@@ -1,0 +1,104 @@
+[
+  {
+    "norad_id": 27386,
+    "name": "ENVISAT",
+    "object_type": "PAYLOAD (RETIRED)",
+    "owner": "ESA",
+    "orbit_regime": "LEO (Sun-Synchronous)",
+    "estimated_mass_kg": 7828,
+    "is_simulated": true,
+    "evidence_source": "ESA public spacecraft overview + SpaceCycle simulated material breakdown",
+    "condition_notes": "Uncontrolled tumble (~2.5 deg/s); intact main bus and 14m solar array; 24+ years of LEO thermal cycling and radiation exposure.",
+    "materials": [
+      { "category": "Aluminium Alloys", "share_pct": 52, "est_kg": 4070, "confidence": 0.78 },
+      { "category": "Solar-Array Materials", "share_pct": 18, "est_kg": 1409, "confidence": 0.72 },
+      { "category": "Titanium Alloys", "share_pct": 12, "est_kg": 939, "confidence": 0.65 },
+      { "category": "Copper", "share_pct": 8, "est_kg": 626, "confidence": 0.60 },
+      { "category": "Steel & Other Metals", "share_pct": 10, "est_kg": 784, "confidence": 0.55 }
+    ]
+  },
+  {
+    "norad_id": 22285,
+    "name": "SL-16 R/B (ZENIT-2 STAGE)",
+    "object_type": "ROCKET BODY",
+    "owner": "CIS",
+    "orbit_regime": "LEO",
+    "estimated_mass_kg": 8300,
+    "is_simulated": true,
+    "evidence_source": "Public Zenit-2 upper-stage reference + SpaceCycle simulated breakdown",
+    "condition_notes": "Large hollow cylindrical aluminium-alloy tank structure; high mass-to-complexity ratio makes it a frequent candidate in ADR/recycling studies.",
+    "materials": [
+      { "category": "Aluminium Alloys", "share_pct": 74, "est_kg": 6142, "confidence": 0.82 },
+      { "category": "Steel & Other Metals", "share_pct": 14, "est_kg": 1162, "confidence": 0.68 },
+      { "category": "Titanium Alloys", "share_pct": 8, "est_kg": 664, "confidence": 0.61 },
+      { "category": "Copper", "share_pct": 4, "est_kg": 332, "confidence": 0.52 }
+    ]
+  },
+  {
+    "norad_id": 16613,
+    "name": "SPOT 1",
+    "object_type": "PAYLOAD (RETIRED)",
+    "owner": "FR",
+    "orbit_regime": "LEO (Sun-Synchronous)",
+    "estimated_mass_kg": 1830,
+    "is_simulated": true,
+    "evidence_source": "CNES public platform specs + SpaceCycle simulated breakdown",
+    "condition_notes": "Decommissioned Earth-observation satellite; moderate mass; optical instruments likely degraded by decades of radiation.",
+    "materials": [
+      { "category": "Aluminium Alloys", "share_pct": 58, "est_kg": 1061, "confidence": 0.74 },
+      { "category": "Solar-Array Materials", "share_pct": 15, "est_kg": 275, "confidence": 0.66 },
+      { "category": "Titanium Alloys", "share_pct": 11, "est_kg": 201, "confidence": 0.58 },
+      { "category": "Copper", "share_pct": 9, "est_kg": 165, "confidence": 0.55 },
+      { "category": "Steel & Other Metals", "share_pct": 7, "est_kg": 128, "confidence": 0.50 }
+    ]
+  },
+  {
+    "norad_id": 5,
+    "name": "VANGUARD 1",
+    "object_type": "PAYLOAD (RETIRED)",
+    "owner": "US",
+    "orbit_regime": "MEO (Elliptical)",
+    "estimated_mass_kg": 1.47,
+    "is_simulated": true,
+    "evidence_source": "NASA historic archive + SpaceCycle simulated breakdown",
+    "condition_notes": "Oldest human-made object still in orbit (launched 1958); negligible mass; heritage/historical value outweighs recycling value.",
+    "materials": [
+      { "category": "Aluminium Alloys", "share_pct": 70, "est_kg": 1.03, "confidence": 0.85 },
+      { "category": "Solar-Array Materials", "share_pct": 15, "est_kg": 0.22, "confidence": 0.70 },
+      { "category": "Copper", "share_pct": 15, "est_kg": 0.22, "confidence": 0.60 }
+    ]
+  },
+  {
+    "norad_id": 22675,
+    "name": "COSMOS 2251 DEB (FRAGMENT)",
+    "object_type": "DEBRIS",
+    "owner": "CIS",
+    "orbit_regime": "LEO",
+    "estimated_mass_kg": 45,
+    "is_simulated": true,
+    "evidence_source": "Simulated fragment profile based on Strela-2M bus",
+    "condition_notes": "High-energy collision fragment; severe structural deformation and unknown micro-fractures; unsuitable for intact component reuse.",
+    "materials": [
+      { "category": "Aluminium Alloys", "share_pct": 65, "est_kg": 29.2, "confidence": 0.48 },
+      { "category": "Steel & Other Metals", "share_pct": 25, "est_kg": 11.3, "confidence": 0.42 },
+      { "category": "Copper", "share_pct": 10, "est_kg": 4.5, "confidence": 0.35 }
+    ]
+  },
+  {
+    "norad_id": 25730,
+    "name": "FENGYUN 1C (PARENT BUS)",
+    "object_type": "DEBRIS",
+    "owner": "PRC",
+    "orbit_regime": "LEO (Sun-Synchronous)",
+    "estimated_mass_kg": 950,
+    "is_simulated": true,
+    "evidence_source": "Simulated structural estimate from public meteorological bus specs",
+    "condition_notes": "Destroyed in 2007 ASAT test; remaining tracked debris pieces carry high fragmentation risk and low inspection certainty.",
+    "materials": [
+      { "category": "Aluminium Alloys", "share_pct": 60, "est_kg": 570, "confidence": 0.45 },
+      { "category": "Titanium Alloys", "share_pct": 15, "est_kg": 142.5, "confidence": 0.40 },
+      { "category": "Solar-Array Materials", "share_pct": 15, "est_kg": 142.5, "confidence": 0.38 },
+      { "category": "Copper", "share_pct": 10, "est_kg": 95, "confidence": 0.35 }
+    ]
+  }
+]
